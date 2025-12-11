@@ -1,2 +1,11 @@
-# Motorcycle-POS-System-UI
 
+  # Motorcycle POS System UI
+
+  This is a code bundle for Motorcycle POS System UI. The original project is available at https://www.figma.com/design/iCKSCvp9i1GIMvVDTMf3lE/Motorcycle-POS-System-UI.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
